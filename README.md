@@ -9,6 +9,6 @@ Software Engineering student graduating spring 2027.
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#492](https://github.com/team-exception-handlers/TransitSync/pull/492#issuecomment-7443724786) in [team-exception-handlers/TransitSync](https://github.com/team-exception-handlers/TransitSync)
-2. 🔒 Closed issue [#236](https://github.com/team-exception-handlers/TransitSync/issues/236) in [team-exception-handlers/TransitSync](https://github.com/team-exception-handlers/TransitSync)
+1. 💪 Opened PR [#526](https://github.com/team-exception-handlers/TransitSync/pull/526) in [team-exception-handlers/TransitSync](https://github.com/team-exception-handlers/TransitSync)
+2. 🗣 Commented on [#492](https://github.com/team-exception-handlers/TransitSync/pull/492#issuecomment-7443724786) in [team-exception-handlers/TransitSync](https://github.com/team-exception-handlers/TransitSync)
 <!--END_SECTION:activity-->
